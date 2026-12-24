@@ -1,0 +1,41 @@
+{
+  "name": "Scroll Blocker",
+  "version": "1.0.1",
+  "description": "Hide YouTube Shorts and limit Reels on Facebook and Instagram.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.youtube.com/*"],
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://*.facebook.com/*"],
+      "js": ["facebookContentScript.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://*.instagram.com/*"],
+      "js": ["instagramContentScript.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_icon": {
+      "16": "assets/icon16.png",
+      "32": "assets/icon32.png"
+    },
+    "default_title": "Scroll Blocker",
+    "default_popup": "popup.html"
+  },
+  "manifest_version": 3
+}

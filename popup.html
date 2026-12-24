@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scroll Blocker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-container">
+    <header class="header">
+      <div class="logo-area">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v10"></path>
+            <path d="M7.05 5.85a8 8 0 1 0 9.9 0"></path>
+          </svg>
+        </div>
+        <div class="header-text">
+          <h1 class="title">Scroll Blocker</h1>
+          <p class="subtitle">Choose what you see</p>
+        </div>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">
+        Dark mode
+      </button>
+    </header>
+
+    <section class="master-section">
+      <button id="masterToggleBtn" class="master-button active" type="button" aria-pressed="true">
+        <div class="master-content">
+          <div class="master-icon-wrap" aria-hidden="true">
+            <svg class="master-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+              <line x1="12" y1="2" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <div class="master-info">
+            <span class="master-title">Protection</span>
+            <span id="masterStatusText" class="master-status">On</span>
+          </div>
+        </div>
+        <div class="master-switch-pill" aria-hidden="true">
+          <span class="master-knob"></span>
+        </div>
+      </button>
+    </section>
+
+    <div id="subTogglesList" class="features-list">
+      <section class="platform-section" aria-labelledby="youtubeHeading">
+        <h2 id="youtubeHeading" class="section-label">YouTube</h2>
+        <label class="feature-card" for="toggleOpenOneShort">
+          <div class="feature-info">
+            <span class="feature-title">Open one Short</span>
+            <span class="feature-desc">Show only the Short you opened.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="toggleOpenOneShort" />
+            <span class="slider"></span>
+          </div>
+        </label>
+
+        <!-- Feature 2: Remove Shorts from YouTube -->
+        <label class="feature-card" for="toggleRemoveShorts">
+          <div class="feature-info">
+            <span class="feature-title">Hide Shorts</span>
+            <span class="feature-desc">Hide Shorts from YouTube.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="toggleRemoveShorts" />
+            <span class="slider"></span>
+          </div>
+        </label>
+
+      </section>
+      <section class="platform-section" aria-labelledby="facebookHeading">
+        <h2 id="facebookHeading" class="section-label">Facebook</h2>
+        <label class="feature-card" for="toggleOpenOneReel">
+          <div class="feature-info">
+            <span class="feature-title">Open one Reel</span>
+            <span class="feature-desc">Stay on the Reel you opened.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="toggleOpenOneReel" />
+            <span class="slider"></span>
+          </div>
+        </label>
+
+        <label class="feature-card" for="toggleRemoveReels">
+          <div class="feature-info">
+            <span class="feature-title">Hide Reels</span>
+            <span class="feature-desc">Hide Reels from Facebook.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="toggleRemoveReels" />
+            <span class="slider"></span>
+          </div>
+        </label>
+      </section>
+      <section class="platform-section" aria-labelledby="instagramHeading">
+        <h2 id="instagramHeading" class="section-label">Instagram</h2>
+        <label class="feature-card" for="toggleOpenOneInstagramReel">
+          <div class="feature-info">
+            <span class="feature-title">Open one Reel</span>
+            <span class="feature-desc">Stay on the Reel you opened.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="toggleOpenOneInstagramReel" />
+            <span class="slider"></span>
+          </div>
+        </label>
+        <label class="feature-card" for="toggleRemoveInstagramReels">
+          <div class="feature-info">
+            <span class="feature-title">Hide Reels</span>
+            <span class="feature-desc">Hide Reels from Instagram.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="toggleRemoveInstagramReels" />
+            <span class="slider"></span>
+          </div>
+        </label>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <p class="footer-text">Changes apply right away.</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
